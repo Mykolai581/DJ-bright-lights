@@ -657,15 +657,6 @@ document.addEventListener("DOMContentLoaded", function () {
         slidesPerView: 3,
         spaceBetween: 30,
       },
-      // 768: {
-      //   slidesPerView: 2,
-      //   spaceBetween: 20,
-      //   centeredSlides: false,
-      // },
-      // 1225: {
-      //   slidesPerView: 2,
-      //   spaceBetween: 0,
-      // },
     },
   });
 });
